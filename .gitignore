@@ -1,0 +1,17 @@
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+*.symvers
+*.order
+.tmp_versions/
+modules.order
+Module.symvers
+*.markers
+*.unsigned
+.*.d
+tools/test-input
+*.swp
+*~
